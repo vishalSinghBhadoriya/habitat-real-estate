@@ -8,6 +8,13 @@ Every dream deserves an address.
 
 HABITAT is an Indian real estate marketplace built with React, Vite, strict TypeScript, React Router, Tailwind CSS and custom CSS. It uses Redux Toolkit, TanStack Query, React Hook Form, Zod, react-i18next, Leaflet and optional Supabase.
 
+## Engineering highlights
+
+- **Search and discovery:** URL-backed filters, map browsing and comparison of up to four listings.
+- **Data architecture:** Redux Toolkit, TanStack Query and optional Supabase authentication and persistence.
+- **Forms:** React Hook Form and Zod for the listing workflow.
+- **Quality:** Strict TypeScript, Vitest, browser smoke checks and database authorization tests.
+
 ## Run locally
 
 ```sh
